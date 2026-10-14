@@ -6,8 +6,10 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 
 @Composable
 fun StartButton(
@@ -21,9 +23,11 @@ fun StartButton(
         )
     ) {
         Text(
-            text = "Click me",
+            text = "Get Started",
             color = Color(0xFFFF9A00),
-            fontStyle = FontStyle.Italic
+            fontFamily = italiana,
+            fontSize =  18.sp,
+            //fontStyle = FontStyle.Italic
         )
     }
 }
