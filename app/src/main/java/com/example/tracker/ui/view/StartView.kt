@@ -13,14 +13,14 @@ import com.example.tracker.ui.theme.BackgroundGradient
 import com.example.tracker.ui.component.StartButton
 
 @Composable
-fun StartView() {
+fun StartView(onNavigateToCalenderView:() -> Unit) {
 
     Column(
         modifier = Modifier.fillMaxSize().background(BackgroundGradient),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center
     ) {
-        StartButton({
-        })
+        StartButton(onNavigateToCalenderView
+        )
     }
 }
