@@ -20,11 +20,7 @@ fun StartView() {
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center
     ) {
-
-        Text(text = "View 1")
-
         StartButton({
-
         })
     }
 }
