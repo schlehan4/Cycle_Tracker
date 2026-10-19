@@ -8,6 +8,7 @@ import com.example.tracker.ui.view.StartView
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import com.example.tracker.ui.Navigation.AppNavigation
 
 import com.example.tracker.ui.theme.TrackerTheme
 
@@ -17,7 +18,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             TrackerTheme {
-                StartView()
+                AppNavigation()
             }
         }
     }
