@@ -14,7 +14,7 @@ fun AppNavigation() {
 
     NavHost(
         navController = navController,
-        startDestination = "start"
+        startDestination = "CalenderView"
     ) {
 
         composable("start") {
@@ -25,8 +25,13 @@ fun AppNavigation() {
             )
         }
 
+
         composable("CalenderView") {
-            CalenderView()
+            CalenderView(
+                onNavigateToAnalysisView = {
+                    navController.navigate("start")
+                }
+            )
         }
     }
 }
