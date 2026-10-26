@@ -18,7 +18,7 @@ import com.example.tracker.ui.theme.Orange
 
 @Composable
 fun CalenderTile(
-    dayDate: Int,
+    dayDate: Int = 1,
     onClick:() -> Unit
     ){
     Box(
