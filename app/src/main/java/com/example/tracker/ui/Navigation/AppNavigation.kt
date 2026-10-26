@@ -6,6 +6,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.example.tracker.ui.view.StartView
 import com.example.tracker.ui.view.CalenderView
+import com.example.tracker.ui.view.DailyDataView
 
 @Composable
 fun AppNavigation() {
@@ -14,7 +15,7 @@ fun AppNavigation() {
 
     NavHost(
         navController = navController,
-        startDestination = "CalenderView"
+        startDestination = "DailyDataView"
     ) {
 
         composable("start") {
@@ -32,6 +33,10 @@ fun AppNavigation() {
                     navController.navigate("start")
                 }
             )
+        }
+
+        composable("DailyDataView"){
+            DailyDataView()
         }
     }
 }
