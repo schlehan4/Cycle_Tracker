@@ -12,7 +12,7 @@ import com.example.tracker.ui.component.CalenderTile
 import com.example.tracker.ui.theme.BackgroundGradient
 
 @Composable
-fun DailyDataView(){
+fun DailyDataView(onNavigateToDailyData:() -> Unit){
     Column(
         modifier = Modifier.fillMaxSize().background(BackgroundGradient),
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -21,6 +21,6 @@ fun DailyDataView(){
         Text(
             text = "Daily Data in Progress"
         )
-        CalenderTile(4)
+        CalenderTile(4, onClick = onNavigateToDailyData)
     }
 }

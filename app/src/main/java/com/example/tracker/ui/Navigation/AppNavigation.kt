@@ -15,7 +15,7 @@ fun AppNavigation() {
 
     NavHost(
         navController = navController,
-        startDestination = "DailyDataView"
+        startDestination = "start"
     ) {
 
         composable("start") {
@@ -30,13 +30,17 @@ fun AppNavigation() {
         composable("CalenderView") {
             CalenderView(
                 onNavigateToAnalysisView = {
-                    navController.navigate("start")
+                    navController.navigate("DailyDataView")
                 }
             )
         }
 
         composable("DailyDataView"){
-            DailyDataView()
+            DailyDataView(
+                    onNavigateToDailyData = {
+                        navController.navigate("start")
+                    }
+            )
         }
     }
 }
